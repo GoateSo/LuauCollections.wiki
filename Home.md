@@ -1,7 +1,7 @@
 # Wiki Directory
 
 ## Conventions
-- typing
+- [typing](https://github.com/GoateSo/LuauCollections/wiki/Typing-conventions)
 - other
 ## Collections
 - BinaryTree
