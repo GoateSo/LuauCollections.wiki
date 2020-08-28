@@ -24,7 +24,7 @@ local tree = Branch(1,
     Leaf(1)
 )
 ```
-## exported functions
+## Exported Functions
 #### `mkLeaf(v:A):Tree[A]`
 **Constructs a leaf from a given value, if none is given, it defaults to the empty leaf `emp`**
 <details>
