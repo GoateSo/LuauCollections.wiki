@@ -1,5 +1,6 @@
 # Typing Conventions
 ## general
+- Any usage of `()` is to indicate a function which does not return anything, (eg: f: A=>())
 - Any usage of `=>X` where X is some type in type descriptions is an alias of `()=>X`, which takes no parameters, and yields a value of type X
 - Any usage of `X*` where X is some type in type descriptions represents a sequence of 0+ values of type X
 - Any usage of `X|Y` where X and Y are types refers to a type union, where a variables can be either type 
