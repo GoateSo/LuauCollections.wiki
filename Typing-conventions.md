@@ -14,4 +14,4 @@
    - however, if `C.toList` and `C.toOption` both had a free type variable `X`, they are to be considered independent of each other
 
 ## wiki docs
-- Any free type variables within the documentation of a certain function is to be documented as the first codeblock of the expanded doc (see doc conventions)
+- Any free type variables within the documentation of a certain function is to be documented as the first codeblock of the expanded doc (see method-doc conventions)
