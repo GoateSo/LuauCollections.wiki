@@ -39,7 +39,7 @@ local tree = Branch(1,
 
 ***
 
-#### `mkBranch(v:A,l:Tree[A],r:Tree[A]):Tree[A]`
+#### `mkBranch(v:A,l:Tree[A]?,r:Tree[A]?):Tree[A]`
 
 **Constructs a Branch from a given value and two subtrees, if subtrees are not provided, they default to `emp`**
 <details>
