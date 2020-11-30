@@ -1,5 +1,5 @@
 # Binary Tree
-Binary Tree data structure, provides abstractions for list traversals, mappings, etc. 
+Binary Tree data structure, provides abstractions for tree traversals, mappings, etc. 
 > Module exports a table of 3 values, the first being the Tree object, the second being the Branch Constructor, the third being the Leaf constructor
 
 represented as a recursive binary tree with two types of nodes,
