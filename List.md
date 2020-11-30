@@ -1,4 +1,3 @@
-# List
 Recursive list data structure
 
 Comprised of two types of nodes
